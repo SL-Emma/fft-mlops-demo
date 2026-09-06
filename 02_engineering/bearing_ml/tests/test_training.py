@@ -15,3 +15,6 @@ def test_training_smoke():
     model, _ = train_model(X, y)
 
     assert model is not None
+
+
+# Does the training pipeline work?
